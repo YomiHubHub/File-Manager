@@ -1,5 +1,7 @@
 #!/bin/bash
 
+echo "Welcome to the world of Bash"
+
 echo "Today's Date is $(Date)"
 
 SMALL="Small"
