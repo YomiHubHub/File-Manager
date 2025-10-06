@@ -1,5 +1,7 @@
 #!/bin/bash
 
+echo "Today's Date is $(Date)"
+
 SMALL="Small"
 MEDIUM="Medium"
 LARGE="Large"
